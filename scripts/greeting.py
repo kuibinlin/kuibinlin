@@ -11,21 +11,21 @@ from html import escape
 from pathlib import Path
 
 GREETING = "Hello, world · 你好，世界"
-PROMPT = "❯"
+PROMPT = ">"  # plain ASCII: every monospace font has it, so it never changes shape
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
 
 FONT = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace"
 FONT_SIZE = 26
 WIDTH, HEIGHT = 480, 44
 
-START = 0.6     # seconds before typing begins
+START = 0.15    # seconds before typing begins; the prompt shows at once
 KEYSTROKE = 0.09  # seconds per character
 PAUSE = 0.3     # extra pause after punctuation, like a person typing
 PAUSE_AFTER = set(",，·")
 
 THEMES = {
-    "light": {"text": "#1f2328", "prompt": "#1a7f37", "cursor": "#57606a"},
-    "dark": {"text": "#e6edf3", "prompt": "#3fb950", "cursor": "#8b949e"},
+    "light": {"text": "#1f2328", "prompt": "#1a7f37"},  # prompt colour is also the cursor's
+    "dark": {"text": "#e6edf3", "prompt": "#3fb950"},
 }
 
 
@@ -74,7 +74,7 @@ def _cursor(colors: dict[str, str], blink_from: float | None = None) -> str:
         f' begin="{blink_from}s" repeatCount="indefinite"/>'
         if blink_from is not None else ""
     )
-    return f'<tspan dx="4" fill="{colors["cursor"]}">▌{blink}</tspan>'
+    return f'<tspan dx="4" fill="{colors["prompt"]}">▌{blink}</tspan>'
 
 
 def main() -> None:
