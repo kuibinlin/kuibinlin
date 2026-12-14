@@ -1,4 +1,4 @@
-### Kuibin Lin
+## Kuibin Lin
 
 I'm curious about how things work. I like experimenting on my own hardware, from homelab projects to local AI models, and I write about what I learn at [linsnotes.com](https://linsnotes.com).
 
@@ -7,7 +7,7 @@ Before tech, I taught Chinese, and I still love classical Chinese thought. Here'
 <!-- DAILY:START -->
 <sub>Mon, 14 Dec 2026</sub>
 
-> **以道觀之，物無貴賤。**  
+> ### 以道觀之，物無貴賤。
 > <sub>yǐ dào guān zhī, wù wú guì jiàn.</sub>
 >
 > *Seen from the Way, nothing is noble or lowly.*  
