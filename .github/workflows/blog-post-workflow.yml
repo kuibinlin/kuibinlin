@@ -1,20 +1,23 @@
-name: Latest blog post workflow
+name: Latest blog posts
+
 on:
   schedule:
-    - cron: "0 0 * * 1"   # Mondays 00:00 UTC (corrected)
+    - cron: "0 0 * * 1" # Mondays 00:00 UTC
   workflow_dispatch:
-  
+
 permissions:
-  contents: write  # Required to update README
-  actions: write
+  contents: write
+
+concurrency:
+  group: readme # shared with the daily wisdom workflow, so the two never push at once
 
 jobs:
-  update-readme-with-blog:
-    name: Update this repo's README with latest blog posts
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: gautamkrishnar/blog-post-workflow@v1 # Use specific version
+      - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          max_post_count: "5"
           feed_list: "https://linsnotes.com/feed.xml"
+          max_post_count: "3"
+          enable_keepalive: false # the daily commit keeps the repository active

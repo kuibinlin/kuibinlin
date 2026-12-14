@@ -1,0 +1,471 @@
+# Daily lines for the README: a classical Chinese line, with a developer's
+# playful take. scripts/daily.py shows one entry a day, picked by date.
+#
+# To add an entry, copy a block and fill in all six fields:
+#
+#   quote    the original line, in traditional characters
+#   pinyin   Hanyu Pinyin with tone marks, all lower case
+#   meaning  a short, natural English translation
+#   source   who said it and where
+#   thought  the take, as a short headline
+#   note     one plain sentence that explains it
+#
+# Keep the notes plain and short: say the idea, skip the jargon. Mix the
+# themes (code, teamwork, learning, life), and only link a quote to code
+# when it fits naturally.
+
+[[entry]]
+quote   = "學而不思則罔，思而不學則殆。"
+pinyin  = "xué ér bù sī zé wǎng, sī ér bù xué zé dài."
+meaning = "Learning without thinking leaves you lost; thinking without learning leaves you in peril."
+source  = "Confucius · 《論語·為政》"
+thought = "Understand the code you use"
+note    = "Let AI help you write code, but make sure you understand it."
+
+[[entry]]
+quote   = "大巧若拙。"
+pinyin  = "dà qiǎo ruò zhuō."
+meaning = "Great skill looks clumsy."
+source  = "Laozi · 《道德經》第四十五章"
+thought = "Simple is hard"
+note    = "The simplest solution often takes the most skill."
+
+[[entry]]
+quote   = "千里之行，始於足下。"
+pinyin  = "qiān lǐ zhī xíng, shǐ yú zú xià."
+meaning = "A journey of a thousand miles begins beneath your feet."
+source  = "Laozi · 《道德經》第六十四章"
+thought = "Start small"
+note    = "Every big system is built from small modules and functions. Start with one."
+
+[[entry]]
+quote   = "君子不器。"
+pinyin  = "jūn zǐ bù qì."
+meaning = "The noble person is not a mere vessel."
+source  = "Confucius · 《論語·為政》"
+thought = "Keep parts swappable"
+note    = "Don't build everything around one specific tool. Leave room to change it."
+
+[[entry]]
+quote   = "吾生也有涯，而知也無涯。"
+pinyin  = "wú shēng yě yǒu yá, ér zhī yě wú yá."
+meaning = "My life has a limit, but knowledge has none."
+source  = "Zhuangzi · 《莊子·養生主》"
+thought = "You can't learn everything"
+note    = "There will always be another tool. Choose what is worth your time."
+
+[[entry]]
+quote   = "工欲善其事，必先利其器。"
+pinyin  = "gōng yù shàn qí shì, bì xiān lì qí qì."
+meaning = "A craftsman who wants to do good work must first sharpen his tools."
+source  = "Confucius · 《論語·衛靈公》"
+thought = "Good tools first"
+note    = "Set up your tools well, and every day of work gets easier."
+
+[[entry]]
+quote   = "上善若水，水善利萬物而不爭。"
+pinyin  = "shàng shàn ruò shuǐ, shuǐ shàn lì wàn wù ér bù zhēng."
+meaning = "The highest good is like water: it benefits all things and does not compete."
+source  = "Laozi · 《道德經》第八章"
+thought = "Help without keeping score"
+note    = "Help your teammates, even when nobody notices."
+
+[[entry]]
+quote   = "知足不辱，知止不殆。"
+pinyin  = "zhī zú bù rǔ, zhī zhǐ bù dài."
+meaning = "Know what is enough and you avoid disgrace; know when to stop and you avoid danger."
+source  = "Laozi · 《道德經》第四十四章"
+thought = "Know when it's enough"
+note    = "Not every problem needs a bigger tool. Sometimes a simple script is enough."
+
+[[entry]]
+quote   = "兵無常勢，水無常形。"
+pinyin  = "bīng wú cháng shì, shuǐ wú cháng xíng."
+meaning = "An army has no fixed formation, as water has no fixed shape."
+source  = "Sunzi · 《孫子兵法·虛實》"
+thought = "Stay flexible"
+note    = "Things change. Build so the parts that change are easy to swap."
+
+[[entry]]
+quote   = "溫故而知新，可以為師矣。"
+pinyin  = "wēn gù ér zhī xīn, kě yǐ wéi shī yǐ."
+meaning = "Revisit the old to understand the new, and you can be a teacher."
+source  = "Confucius · 《論語·為政》"
+thought = "Read the old code first"
+note    = "Before you replace code, understand why it was written that way."
+
+[[entry]]
+quote   = "鍥而不舍，金石可鏤。"
+pinyin  = "qiè ér bù shě, jīn shí kě lòu."
+meaning = "Keep carving, and even metal and stone will yield."
+source  = "Xunzi · 《荀子·勸學》"
+thought = "Keep at it"
+note    = "Hard bugs give way to patience."
+
+[[entry]]
+quote   = "名不正，則言不順。"
+pinyin  = "míng bù zhèng, zé yán bù shùn."
+meaning = "If names are not right, words will not ring true."
+source  = "Confucius · 《論語·子路》"
+thought = "Name things well"
+note    = "Good names make code easy to read and easy to talk about."
+
+[[entry]]
+quote   = "盡信書，則不如無書。"
+pinyin  = "jìn xìn shū, zé bù rú wú shū."
+meaning = "To believe every word of a book is worse than having no book."
+source  = "Mencius · 《孟子·盡心下》"
+thought = "Question your sources"
+note    = "Docs, blogs and AI can all be wrong. Check before you trust."
+
+[[entry]]
+quote   = "為學日益，為道日損。"
+pinyin  = "wéi xué rì yì, wéi dào rì sǔn."
+meaning = "In learning, something is gained each day; in the Way, something is let go each day."
+source  = "Laozi · 《道德經》第四十八章"
+thought = "Less is more"
+note    = "Learn something new each day, and remove something you don't need."
+
+[[entry]]
+quote   = "如切如磋，如琢如磨。"
+pinyin  = "rú qiē rú cuō, rú zhuó rú mó."
+meaning = "As if cut and filed, as if carved and polished."
+source  = "《詩經·衛風·淇奧》"
+thought = "Review together"
+note    = "Code review is teammates polishing the work together."
+
+[[entry]]
+quote   = "君子生非異也，善假於物也。"
+pinyin  = "jūn zǐ shēng fēi yì yě, shàn jiǎ yú wù yě."
+meaning = "The capable are not born different; they are good at making use of things."
+source  = "Xunzi · 《荀子·勸學》"
+thought = "Use tools well"
+note    = "Good engineers aren't born different; they make good use of their tools."
+
+[[entry]]
+quote   = "知之為知之，不知為不知，是知也。"
+pinyin  = "zhī zhī wéi zhī zhī, bù zhī wéi bù zhī, shì zhī yě."
+meaning = "To know what you know and admit what you don't: that is knowledge."
+source  = "Confucius · 《論語·為政》"
+thought = "Say \"I don't know\""
+note    = "Admitting what you don't know is how you start to learn it."
+
+[[entry]]
+quote   = "合抱之木，生於毫末；九層之臺，起於累土。"
+pinyin  = "hé bào zhī mù, shēng yú háo mò; jiǔ céng zhī tái, qǐ yú lěi tǔ."
+meaning = "A tree you can barely embrace grows from a sprout; a nine-storey tower rises from a heap of earth."
+source  = "Laozi · 《道德經》第六十四章"
+thought = "Small commits"
+note    = "Each commit does one thing. Big changes are many small ones."
+
+[[entry]]
+quote   = "治大國若烹小鮮。"
+pinyin  = "zhì dà guó ruò pēng xiǎo xiān."
+meaning = "Govern a great state as you would cook a small fish."
+source  = "Laozi · 《道德經》第六十章"
+thought = "Leave working code alone"
+note    = "Add new things without rewriting what already works."
+
+[[entry]]
+quote   = "不登高山，不知天之高也；不臨深谿，不知地之厚也。"
+pinyin  = "bù dēng gāo shān, bù zhī tiān zhī gāo yě; bù lín shēn xī, bù zhī dì zhī hòu yě."
+meaning = "Without climbing a high mountain you cannot know how high the sky is; without looking into a deep gorge you cannot know how deep the earth is."
+source  = "Xunzi · 《荀子·勸學》"
+thought = "Learn by doing"
+note    = "Some things you only understand by building and running them yourself."
+
+[[entry]]
+quote   = "欲速則不達。"
+pinyin  = "yù sù zé bù dá."
+meaning = "Haste and you will not arrive."
+source  = "Confucius · 《論語·子路》"
+thought = "Don't rush"
+note    = "Shortcuts taken in a hurry cost more time later."
+
+[[entry]]
+quote   = "依乎天理，批大郤，導大窾，因其固然。"
+pinyin  = "yī hū tiān lǐ, pī dà xì, dǎo dà kuǎn, yīn qí gù rán."
+meaning = "Follow the natural grain: cut at the joints, pass through the hollows, go with how things are."
+source  = "Zhuangzi · 《莊子·養生主》"
+thought = "Follow the natural seams"
+note    = "Split a system where it naturally divides, and each part stays simple."
+
+[[entry]]
+quote   = "知人者智，自知者明。"
+pinyin  = "zhī rén zhě zhì, zì zhī zhě míng."
+meaning = "Knowing others is intelligence; knowing yourself is true wisdom."
+source  = "Laozi · 《道德經》第三十三章"
+thought = "Know your team, know yourself"
+note    = "Know your teammates' strengths, and your own weak spots."
+
+[[entry]]
+quote   = "千丈之堤，以螻蟻之穴潰。"
+pinyin  = "qiān zhàng zhī dī, yǐ lóu yǐ zhī xué kuì."
+meaning = "A thousand-foot dyke falls through an ant's hole."
+source  = "Han Feizi · 《韓非子·喻老》"
+thought = "Fix small problems early"
+note    = "A small bug ignored today becomes a big failure later."
+
+[[entry]]
+quote   = "學而時習之，不亦說乎？"
+pinyin  = "xué ér shí xí zhī, bù yì yuè hū?"
+meaning = "To learn, and to practise it often: is that not a pleasure?"
+source  = "Confucius · 《論語·學而》"
+thought = "Practise what you learn"
+note    = "Reading teaches you. Building with it makes it stick."
+
+[[entry]]
+quote   = "為者敗之，執者失之。"
+pinyin  = "wéi zhě bài zhī, zhí zhě shī zhī."
+meaning = "Force it and you ruin it; grasp it and you lose it."
+source  = "Laozi · 《道德經》第二十九章"
+thought = "Don't force it"
+note    = "If a design keeps fighting you, try a different one."
+
+[[entry]]
+quote   = "過而不改，是謂過矣。"
+pinyin  = "guò ér bù gǎi, shì wèi guò yǐ."
+meaning = "To err and not correct it: that is the real error."
+source  = "Confucius · 《論語·衛靈公》"
+thought = "Fix your mistakes"
+note    = "A wrong design is fine. Keeping it is the real mistake."
+
+[[entry]]
+quote   = "吾嘗終日而思矣，不如須臾之所學也。"
+pinyin  = "wú cháng zhōng rì ér sī yǐ, bù rú xū yú zhī suǒ xué yě."
+meaning = "I once spent a whole day thinking; it was worth less than a moment of learning."
+source  = "Xunzi · 《荀子·勸學》"
+thought = "Try it"
+note    = "Running the code teaches more than thinking about it all day."
+
+[[entry]]
+quote   = "入竟而問禁，入國而問俗，入門而問諱。"
+pinyin  = "rù jìng ér wèn jìn, rù guó ér wèn sú, rù mén ér wèn huì."
+meaning = "Crossing a border, ask what is forbidden; entering a state, ask its customs; entering a home, ask what not to say."
+source  = "《禮記·曲禮上》"
+thought = "Learn the conventions first"
+note    = "In a new team or codebase, learn how things are done before changing them."
+
+[[entry]]
+quote   = "君子和而不同。"
+pinyin  = "jūn zǐ hé ér bù tóng."
+meaning = "The noble person seeks harmony, not sameness."
+source  = "Confucius · 《論語·子路》"
+thought = "Agree on the goal"
+note    = "A good team shares the same goal, not the same opinions."
+
+[[entry]]
+quote   = "物有本末，事有終始。知所先後，則近道矣。"
+pinyin  = "wù yǒu běn mò, shì yǒu zhōng shǐ. zhī suǒ xiān hòu, zé jìn dào yǐ."
+meaning = "Things have roots and branches, affairs have beginnings and ends. Know what comes first, and you are near the Way."
+source  = "《禮記·大學》"
+thought = "First things first"
+note    = "Build the foundation before the features."
+
+[[entry]]
+quote   = "大音希聲，大象無形。"
+pinyin  = "dà yīn xī shēng, dà xiàng wú xíng."
+meaning = "The greatest sound is barely heard; the greatest form has no shape."
+source  = "Laozi · 《道德經》第四十一章"
+thought = "Good work is quiet"
+note    = "When infrastructure works well, nobody notices it."
+
+[[entry]]
+quote   = "三人行，必有我師焉。"
+pinyin  = "sān rén xíng, bì yǒu wǒ shī yān."
+meaning = "Walking with two others, I will always find a teacher."
+source  = "Confucius · 《論語·述而》"
+thought = "Learn from everyone"
+note    = "Everyone on the team knows something you don't."
+
+[[entry]]
+quote   = "天下難事，必作於易；天下大事，必作於細。"
+pinyin  = "tiān xià nán shì, bì zuò yú yì; tiān xià dà shì, bì zuò yú xì."
+meaning = "Hard things begin as easy ones; great things begin as small ones."
+source  = "Laozi · 《道德經》第六十三章"
+thought = "Break it down"
+note    = "Split a hard problem into small, easy ones."
+
+[[entry]]
+quote   = "辭達而已矣。"
+pinyin  = "cí dá ér yǐ yǐ."
+meaning = "Words should convey the meaning, and that is all."
+source  = "Confucius · 《論語·衛靈公》"
+thought = "Say only what's needed"
+note    = "Clear code needs few comments. Use them to explain why."
+
+[[entry]]
+quote   = "生於憂患，死於安樂。"
+pinyin  = "shēng yú yōu huàn, sǐ yú ān lè."
+meaning = "Hardship keeps us alive; comfort lets us wither."
+source  = "Mencius · 《孟子·告子下》"
+thought = "Keep learning"
+note    = "Too much comfort stops growth. Try something new."
+
+[[entry]]
+quote   = "己所不欲，勿施於人。"
+pinyin  = "jǐ suǒ bù yù, wù shī yú rén."
+meaning = "Do not impose on others what you do not wish for yourself."
+source  = "Confucius · 《論語·顏淵》"
+thought = "Think of the next person"
+note    = "Write code you would be happy to take over."
+
+[[entry]]
+quote   = "少則得，多則惑。"
+pinyin  = "shǎo zé dé, duō zé huò."
+meaning = "Have little and you gain; have much and you are lost."
+source  = "Laozi · 《道德經》第二十二章"
+thought = "Keep it small"
+note    = "Give each part only what it needs. Less to learn, less to break."
+
+[[entry]]
+quote   = "不積跬步，無以至千里；不積小流，無以成江海。"
+pinyin  = "bù jī kuǐ bù, wú yǐ zhì qiān lǐ; bù jī xiǎo liú, wú yǐ chéng jiāng hǎi."
+meaning = "Without half-steps, no thousand miles; without small streams, no rivers or seas."
+source  = "Xunzi · 《荀子·勸學》"
+thought = "Small contributions add up"
+note    = "Many small contributions build a big project."
+
+[[entry]]
+quote   = "青，取之於藍，而青於藍。"
+pinyin  = "qīng, qǔ zhī yú lán, ér qīng yú lán."
+meaning = "Indigo comes from the indigo plant, yet is bluer than the plant."
+source  = "Xunzi · 《荀子·勸學》"
+thought = "Help others go further"
+note    = "Good mentors are glad when juniors surpass them."
+
+[[entry]]
+quote   = "知止而後有定。"
+pinyin  = "zhī zhǐ ér hòu yǒu dìng."
+meaning = "Know where to stop, and you will be settled."
+source  = "《禮記·大學》"
+thought = "Build only what you need"
+note    = "Build what is needed now, not what might be needed someday."
+
+[[entry]]
+quote   = "博學之，審問之，慎思之，明辨之，篤行之。"
+pinyin  = "bó xué zhī, shěn wèn zhī, shèn sī zhī, míng biàn zhī, dǔ xíng zhī."
+meaning = "Study widely, question closely, think carefully, judge clearly, act with commitment."
+source  = "《禮記·中庸》"
+thought = "Learn, ask, think, check, do"
+note    = "A simple loop for learning anything, and for debugging too."
+
+[[entry]]
+quote   = "天下莫柔弱於水，而攻堅強者莫之能勝。"
+pinyin  = "tiān xià mò róu ruò yú shuǐ, ér gōng jiān qiáng zhě mò zhī néng shèng."
+meaning = "Nothing is softer than water, yet nothing is better at wearing down the hard."
+source  = "Laozi · 《道德經》第七十八章"
+thought = "Patience beats force"
+note    = "Calm, clear communication solves problems that pushing harder cannot."
+
+[[entry]]
+quote   = "慎終如始，則無敗事。"
+pinyin  = "shèn zhōng rú shǐ, zé wú bài shì."
+meaning = "Be as careful at the end as at the start, and nothing will fail."
+source  = "Laozi · 《道德經》第六十四章"
+thought = "Finish properly"
+note    = "Tests, docs and cleanup are part of the work."
+
+[[entry]]
+quote   = "臣之所好者道也，進乎技矣。"
+pinyin  = "chén zhī suǒ hào zhě dào yě, jìn hū jì yǐ."
+meaning = "What I care about is the Way, which goes beyond technique."
+source  = "Zhuangzi · 《莊子·養生主》"
+thought = "Understand, don't just copy"
+note    = "Tools change. Understanding why things work lasts."
+
+[[entry]]
+quote   = "凡事豫則立，不豫則廢。"
+pinyin  = "fán shì yù zé lì, bù yù zé fèi."
+meaning = "Prepare and you stand; fail to prepare and you fall."
+source  = "《禮記·中庸》"
+thought = "Plan for failure"
+note    = "Decide in advance what happens when something goes down."
+
+[[entry]]
+quote   = "前事不忘，後事之師。"
+pinyin  = "qián shì bù wàng, hòu shì zhī shī."
+meaning = "The past, remembered, teaches the future."
+source  = "《戰國策·趙策一》"
+thought = "Learn from incidents"
+note    = "Write down what broke and why, so it doesn't happen again."
+
+[[entry]]
+quote   = "以道觀之，物無貴賤。"
+pinyin  = "yǐ dào guān zhī, wù wú guì jiàn."
+meaning = "Seen from the Way, nothing is noble or lowly."
+source  = "Zhuangzi · 《莊子·秋水》"
+thought = "Every tool has its place"
+note    = "Simple tools still solve real problems."
+
+[[entry]]
+quote   = "兼聽則明，偏信則暗。"
+pinyin  = "jiān tīng zé míng, piān xìn zé àn."
+meaning = "Listen to many and you see clearly; trust one and you are in the dark."
+source  = "Wei Zheng · 《資治通鑑·唐紀》"
+thought = "Listen to everyone"
+note    = "Hear every side before you make a decision."
+
+[[entry]]
+quote   = "吾道一以貫之。"
+pinyin  = "wú dào yī yǐ guàn zhī."
+meaning = "My way has one thread running through it."
+source  = "Confucius · 《論語·里仁》"
+thought = "Be consistent"
+note    = "Pick one style and use it everywhere."
+
+[[entry]]
+quote   = "言必信，行必果。"
+pinyin  = "yán bì xìn, xíng bì guǒ."
+meaning = "Words must be kept; deeds must be carried through."
+source  = "Confucius · 《論語·子路》"
+thought = "Keep your promises"
+note    = "Code should do what it says it does. So should people."
+
+[[entry]]
+quote   = "居安思危，思則有備，有備無患。"
+pinyin  = "jū ān sī wēi, sī zé yǒu bèi, yǒu bèi wú huàn."
+meaning = "In safety, think of danger; thinking, you prepare; prepared, you need not fear."
+source  = "《左傳·襄公十一年》"
+thought = "Be prepared"
+note    = "Keep backups, and test that you can restore them."
+
+[[entry]]
+quote   = "愛人者，人恆愛之；敬人者，人恆敬之。"
+pinyin  = "ài rén zhě, rén héng ài zhī; jìng rén zhě, rén héng jìng zhī."
+meaning = "Those who care for others are cared for; those who respect others are respected."
+source  = "Mencius · 《孟子·離婁下》"
+thought = "Respect your teammates"
+note    = "Question the code, respect the person."
+
+[[entry]]
+quote   = "吾日三省吾身。"
+pinyin  = "wú rì sān xǐng wú shēn."
+meaning = "Each day I examine myself three times."
+source  = "Zengzi · 《論語·學而》"
+thought = "Review your own work"
+note    = "Read your change once more before you ask others to."
+
+[[entry]]
+quote   = "用志不分，乃凝於神。"
+pinyin  = "yòng zhì bù fēn, nǎi níng yú shén."
+meaning = "An undivided mind becomes wholly focused."
+source  = "Zhuangzi · 《莊子·達生》"
+thought = "Do one thing well"
+note    = "Each function should have one job. Focused code is easier to change."
+
+[[entry]]
+quote   = "舉一隅不以三隅反，則不復也。"
+pinyin  = "jǔ yī yú bù yǐ sān yú fǎn, zé bù fù yě."
+meaning = "If I show one corner and the student cannot find the other three, I do not repeat myself."
+source  = "Confucius · 《論語·述而》"
+thought = "The rule of three"
+note    = "Wait until code repeats three times before you make it reusable."
+
+[[entry]]
+quote   = "失之毫釐，差以千里。"
+pinyin  = "shī zhī háo lí, chā yǐ qiān lǐ."
+meaning = "Off by a hair at the start, off by a thousand miles at the end."
+source  = "Sima Qian · 《史記·太史公自序》"
+thought = "Check inputs early"
+note    = "A small error at the start becomes a big one later."

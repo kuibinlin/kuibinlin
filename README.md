@@ -1,16 +1,35 @@
-# Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="4%"> <img src="https://komarev.com/ghpvc/?username=linsnotes&label=Profile%20views&color=blue&style=flat&abbreviated=true" alt="Profile views" align="right" />
+### Kuibin Lin
 
-### **I learn by doing, from homelab builds to AI, and share step-by-step notes on [my blog](https://linsnotes.com).**
+I'm curious about how things work. I like experimenting on my own hardware, from homelab projects to local AI models, and I write about what I learn at [linsnotes.com](https://linsnotes.com).
 
-### Play. Learn. Share.
+Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
+<!-- DAILY:START -->
+<sub>Mon, 14 Dec 2026</sub>
 
-### 📚 Latest Posts
+> **以道觀之，物無貴賤。**  
+> <sub>yǐ dào guān zhī, wù wú guì jiàn.</sub>
+>
+> *Seen from the Way, nothing is noble or lowly.*  
+> <sub>— Zhuangzi · 《莊子·秋水》</sub>
+>
+> **Every tool has its place**  
+> Simple tools still solve real problems.
+
+<sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
+<!-- DAILY:END -->
+
+#### Building
+
+- **[nt2w](https://github.com/kuibinlin/nt2w)**: No Time to Watch. Your YouTube channels, transcribed and summarised on your own machine.
+- **[hsk-mcp-server](https://github.com/kuibinlin/hsk-mcp-server)**: HSK Chinese vocabulary for AI agents, over MCP.
+- **homelab**: Self-hosted servers, networking, containers and VPNs: where I try things out, break them and fix them. Notes [on the blog](https://linsnotes.com).
+
+#### Writing
+
 <!-- BLOG-POST-LIST:START -->
 - [Building a Kubernetes Lab with k3s and LXD Part 8 Monitoring with Prometheus and Grafana](https://linsnotes.com/posts/building-a-kubernetes-lab-with-k3s-and-lxd-part-8-monitoring-with-prometheus-and-grafana/)
 - [Building a Kubernetes Lab with k3s and LXD Part 7 Securing with TLS and cert manager](https://linsnotes.com/posts/building-a-kubernetes-lab-with-k3s-and-lxd-part-7-securing-with-tls-and-cert-manager/)
 - [Building a Kubernetes Lab with k3s and LXD Part 6 GitOps with Argo CD](https://linsnotes.com/posts/building-a-kubernetes-lab-with-k3s-and-lxd-part-6-gitops-with-argo-cd/)
-- [Building a Kubernetes Lab with k3s and LXD Part 5 Exposing Applications](https://linsnotes.com/posts/building-a-kubernetes-lab-with-k3s-and-lxd-part-5-exposing-applications/)
-- [Building a Kubernetes Lab with k3s and LXD Part 4 Adding Persistent Storage](https://linsnotes.com/posts/building-a-kubernetes-lab-with-k3s-and-lxd-part-4-adding-persistent-storage/)
 <!-- BLOG-POST-LIST:END -->
 
