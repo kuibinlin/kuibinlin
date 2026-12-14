@@ -45,8 +45,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *The noble person is not a mere vessel.*  
 > <sub>— Confucius · 《論語·為政》</sub>
 >
-> **Keep parts swappable**  
-> Don't build everything around one specific tool. Leave room to change it.
+> **Not a one-tool engineer**  
+> A good engineer isn't defined by one language or framework. They pick up whatever the problem needs.
 
 <sub>5</sub>
 
@@ -67,8 +67,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *A craftsman who wants to do good work must first sharpen his tools.*  
 > <sub>— Confucius · 《論語·衛靈公》</sub>
 >
-> **Good tools first**  
-> Set up your tools well, and every day of work gets easier.
+> **Let the robots nag you**  
+> Set up pre-commit hooks and CI on day one, so your teammates don't have to.
 
 <sub>7</sub>
 
@@ -83,14 +83,14 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 
 <sub>8</sub>
 
-> **知足不辱，知止不殆。**  
-> <sub>zhī zú bù rǔ, zhī zhǐ bù dài.</sub>
+> **讀書百遍，其義自見。**  
+> <sub>dú shū bǎi biàn, qí yì zì xiàn.</sub>
 >
-> *Know what is enough and you avoid disgrace; know when to stop and you avoid danger.*  
-> <sub>— Laozi · 《道德經》第四十四章</sub>
+> *Read a book a hundred times, and its meaning will reveal itself.*  
+> <sub>— Dong Yu · 《三國志·魏書》注</sub>
 >
-> **Know when it's enough**  
-> Not every problem needs a bigger tool. Sometimes a simple script is enough.
+> **Read the error message again**  
+> The answer is usually in there. Read it slowly, one more time.
 
 <sub>9</sub>
 
@@ -111,8 +111,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *Revisit the old to understand the new, and you can be a teacher.*  
 > <sub>— Confucius · 《論語·為政》</sub>
 >
-> **Read the old code first**  
-> Before you replace code, understand why it was written that way.
+> **How LLMs work, 2,500 years early**  
+> Learn from old text, produce something new, and now it's teaching everyone.
 
 <sub>11</sub>
 
@@ -155,19 +155,19 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *In learning, something is gained each day; in the Way, something is let go each day.*  
 > <sub>— Laozi · 《道德經》第四十八章</sub>
 >
-> **Less is more**  
-> Learn something new each day, and remove something you don't need.
+> **From adding to letting go**  
+> Engineers grow by adding skills. Leaders of big projects grow by letting go of details and control.
 
 <sub>15</sub>
 
-> **如切如磋，如琢如磨。**  
-> <sub>rú qiē rú cuō, rú zhuó rú mó.</sub>
+> **教學相長。**  
+> <sub>jiào xué xiāng zhǎng.</sub>
 >
-> *As if cut and filed, as if carved and polished.*  
-> <sub>— 《詩經·衛風·淇奧》</sub>
+> *Teaching and learning help each other grow.*  
+> <sub>— 《禮記·學記》</sub>
 >
-> **Review together**  
-> Code review is teammates polishing the work together.
+> **Teach to learn**  
+> Explaining your code, or writing about it, shows you what you don't understand yet.
 
 <sub>16</sub>
 
@@ -281,14 +281,14 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 
 <sub>26</sub>
 
-> **為者敗之，執者失之。**  
-> <sub>wéi zhě bài zhī, zhí zhě shī zhī.</sub>
+> **他山之石，可以攻玉。**  
+> <sub>tā shān zhī shí, kě yǐ gōng yù.</sub>
 >
-> *Force it and you ruin it; grasp it and you lose it.*  
-> <sub>— Laozi · 《道德經》第二十九章</sub>
+> *Stones from other hills can polish your jade.*  
+> <sub>— 《詩經·小雅·鶴鳴》</sub>
 >
-> **Don't force it**  
-> If a design keeps fighting you, try a different one.
+> **Read other people's code**  
+> Other projects are full of ideas that can polish your own.
 
 <sub>27</sub>
 
@@ -496,8 +496,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *What I care about is the Way, which goes beyond technique.*  
 > <sub>— Zhuangzi · 《莊子·養生主》</sub>
 >
-> **Understand, don't just copy**  
-> Tools change. Understanding why things work lasts.
+> **Fundamentals outlast frameworks**  
+> Languages and tools are 技. The ideas of computing underneath are 道.
 
 <sub>46</sub>
 
@@ -540,8 +540,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *Listen to many and you see clearly; trust one and you are in the dark.*  
 > <sub>— Wei Zheng · 《資治通鑑·唐紀》</sub>
 >
-> **Listen to everyone**  
-> Hear every side before you make a decision.
+> **Ask more than one model**  
+> Let a few models or agents review it. Where they disagree is where to look closer.
 
 <sub>50</sub>
 
@@ -584,8 +584,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *Those who care for others are cared for; those who respect others are respected.*  
 > <sub>— Mencius · 《孟子·離婁下》</sub>
 >
-> **Respect your teammates**  
-> Question the code, respect the person.
+> **Code review karma**  
+> Be kind to other people's code. Yours is up for review next.
 
 <sub>54</sub>
 
@@ -617,8 +617,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *If I show one corner and the student cannot find the other three, I do not repeat myself.*  
 > <sub>— Confucius · 《論語·述而》</sub>
 >
-> **The rule of three**  
-> Wait until code repeats three times before you make it reusable.
+> **Concepts carry over**  
+> Learn an idea well in one language, and you'll recognise it in every other.
 
 <sub>57</sub>
 
