@@ -529,8 +529,8 @@ All 57 lines that take turns on my [GitHub profile](https://github.com/kuibinlin
 > *Seen from the Way, nothing is noble or lowly.*  
 > <sub>— Zhuangzi · 《莊子·秋水》</sub>
 >
-> **Every tool has its place**  
-> Simple tools still solve real problems.
+> **End the language wars**  
+> No language is noble or lowly. There's only the right one for the problem.
 
 <sub>49</sub>
 

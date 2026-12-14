@@ -13,8 +13,8 @@ Before tech, I taught Chinese, and I still love classical Chinese thought. Here'
 > *Seen from the Way, nothing is noble or lowly.*  
 > <sub>— Zhuangzi · 《莊子·秋水》</sub>
 >
-> **Every tool has its place**  
-> Simple tools still solve real problems.
+> **End the language wars**  
+> No language is noble or lowly. There's only the right one for the problem.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
