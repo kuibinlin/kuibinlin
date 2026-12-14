@@ -1,4 +1,4 @@
-## Hello, world · 你好，世界
+## Hello, world · 你好，世界 <img src="assets/cursor.svg" height="24" alt="">
 
 I'm curious about how things work. I like experimenting on my own hardware, from homelab projects to local AI models, and I write about what I learn at [linsnotes.com](https://linsnotes.com).
 
