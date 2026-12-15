@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Mon, 14 Dec 2026</sub>
+<sub>Tue, 15 Dec 2026</sub>
 
-> ### 以道觀之，物無貴賤。
-> <sub>yǐ dào guān zhī, wù wú guì jiàn.</sub>
+> ### 兼聽則明，偏信則暗。
+> <sub>jiān tīng zé míng, piān xìn zé àn.</sub>
 >
-> *Seen from the Way, nothing is noble or lowly.*  
-> <sub>— Zhuangzi · 《莊子·秋水》</sub>
+> *Listen to many and you see clearly; trust one and you are in the dark.*  
+> <sub>— Wei Zheng · 《資治通鑑·唐紀》</sub>
 >
-> **End the language wars**  
-> No language is noble or lowly. There's only the right one for the problem.
+> **Ask more than one model**  
+> Let a few models or agents review it. Where they disagree is where to look closer.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
