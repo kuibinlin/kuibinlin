@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Wed, 16 Dec 2026</sub>
+<sub>Thu, 17 Dec 2026</sub>
 
-> ### 吾道一以貫之。
-> <sub>wú dào yī yǐ guàn zhī.</sub>
+> ### 言必信，行必果。
+> <sub>yán bì xìn, xíng bì guǒ.</sub>
 >
-> *My way has one thread running through it.*  
-> <sub>— Confucius · 《論語·里仁》</sub>
+> *Words must be kept; deeds must be carried through.*  
+> <sub>— Confucius · 《論語·子路》</sub>
 >
-> **Be consistent**  
-> Pick one style and use it everywhere.
+> **Keep your promises**  
+> Code should do what it says it does. So should people.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
