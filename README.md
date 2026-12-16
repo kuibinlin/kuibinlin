@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Tue, 15 Dec 2026</sub>
+<sub>Wed, 16 Dec 2026</sub>
 
-> ### 兼聽則明，偏信則暗。
-> <sub>jiān tīng zé míng, piān xìn zé àn.</sub>
+> ### 吾道一以貫之。
+> <sub>wú dào yī yǐ guàn zhī.</sub>
 >
-> *Listen to many and you see clearly; trust one and you are in the dark.*  
-> <sub>— Wei Zheng · 《資治通鑑·唐紀》</sub>
+> *My way has one thread running through it.*  
+> <sub>— Confucius · 《論語·里仁》</sub>
 >
-> **Ask more than one model**  
-> Let a few models or agents review it. Where they disagree is where to look closer.
+> **Be consistent**  
+> Pick one style and use it everywhere.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
