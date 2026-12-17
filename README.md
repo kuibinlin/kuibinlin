@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Thu, 17 Dec 2026</sub>
+<sub>Fri, 18 Dec 2026</sub>
 
-> ### 言必信，行必果。
-> <sub>yán bì xìn, xíng bì guǒ.</sub>
+> ### 居安思危，思則有備，有備無患。
+> <sub>jū ān sī wēi, sī zé yǒu bèi, yǒu bèi wú huàn.</sub>
 >
-> *Words must be kept; deeds must be carried through.*  
-> <sub>— Confucius · 《論語·子路》</sub>
+> *In safety, think of danger; thinking, you prepare; prepared, you need not fear.*  
+> <sub>— 《左傳·襄公十一年》</sub>
 >
-> **Keep your promises**  
-> Code should do what it says it does. So should people.
+> **Be prepared**  
+> Keep backups, and test that you can restore them.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
