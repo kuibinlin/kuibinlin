@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Fri, 18 Dec 2026</sub>
+<sub>Sat, 19 Dec 2026</sub>
 
-> ### 居安思危，思則有備，有備無患。
-> <sub>jū ān sī wēi, sī zé yǒu bèi, yǒu bèi wú huàn.</sub>
+> ### 愛人者，人恆愛之；敬人者，人恆敬之。
+> <sub>ài rén zhě, rén héng ài zhī; jìng rén zhě, rén héng jìng zhī.</sub>
 >
-> *In safety, think of danger; thinking, you prepare; prepared, you need not fear.*  
-> <sub>— 《左傳·襄公十一年》</sub>
+> *Those who care for others are cared for; those who respect others are respected.*  
+> <sub>— Mencius · 《孟子·離婁下》</sub>
 >
-> **Be prepared**  
-> Keep backups, and test that you can restore them.
+> **Code review karma**  
+> Be kind to other people's code. Yours is up for review next.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
