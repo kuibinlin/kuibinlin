@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Sat, 19 Dec 2026</sub>
+<sub>Sun, 20 Dec 2026</sub>
 
-> ### 愛人者，人恆愛之；敬人者，人恆敬之。
-> <sub>ài rén zhě, rén héng ài zhī; jìng rén zhě, rén héng jìng zhī.</sub>
+> ### 吾日三省吾身。
+> <sub>wú rì sān xǐng wú shēn.</sub>
 >
-> *Those who care for others are cared for; those who respect others are respected.*  
-> <sub>— Mencius · 《孟子·離婁下》</sub>
+> *Each day I examine myself three times.*  
+> <sub>— Zengzi · 《論語·學而》</sub>
 >
-> **Code review karma**  
-> Be kind to other people's code. Yours is up for review next.
+> **Review your own work**  
+> Read your change once more before you ask others to.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
