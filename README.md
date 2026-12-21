@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Mon, 21 Dec 2026</sub>
+<sub>Tue, 22 Dec 2026</sub>
 
-> ### 用志不分，乃凝於神。
-> <sub>yòng zhì bù fēn, nǎi níng yú shén.</sub>
+> ### 舉一隅不以三隅反，則不復也。
+> <sub>jǔ yī yú bù yǐ sān yú fǎn, zé bù fù yě.</sub>
 >
-> *An undivided mind becomes wholly focused.*  
-> <sub>— Zhuangzi · 《莊子·達生》</sub>
+> *If I show one corner and the student cannot find the other three, I do not repeat myself.*  
+> <sub>— Confucius · 《論語·述而》</sub>
 >
-> **Do one thing well**  
-> Each function should have one job. Focused code is easier to change.
+> **Concepts carry over**  
+> Learn an idea well in one language, and you'll recognise it in every other.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
