@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Tue, 22 Dec 2026</sub>
+<sub>Wed, 23 Dec 2026</sub>
 
-> ### 舉一隅不以三隅反，則不復也。
-> <sub>jǔ yī yú bù yǐ sān yú fǎn, zé bù fù yě.</sub>
+> ### 失之毫釐，差以千里。
+> <sub>shī zhī háo lí, chā yǐ qiān lǐ.</sub>
 >
-> *If I show one corner and the student cannot find the other three, I do not repeat myself.*  
-> <sub>— Confucius · 《論語·述而》</sub>
+> *Off by a hair at the start, off by a thousand miles at the end.*  
+> <sub>— Sima Qian · 《史記·太史公自序》</sub>
 >
-> **Concepts carry over**  
-> Learn an idea well in one language, and you'll recognise it in every other.
+> **Check inputs early**  
+> A small error at the start becomes a big one later.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
