@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Wed, 23 Dec 2026</sub>
+<sub>Thu, 24 Dec 2026</sub>
 
-> ### 失之毫釐，差以千里。
-> <sub>shī zhī háo lí, chā yǐ qiān lǐ.</sub>
+> ### 學而不思則罔，思而不學則殆。
+> <sub>xué ér bù sī zé wǎng, sī ér bù xué zé dài.</sub>
 >
-> *Off by a hair at the start, off by a thousand miles at the end.*  
-> <sub>— Sima Qian · 《史記·太史公自序》</sub>
+> *Learning without thinking leaves you lost; thinking without learning leaves you in peril.*  
+> <sub>— Confucius · 《論語·為政》</sub>
 >
-> **Check inputs early**  
-> A small error at the start becomes a big one later.
+> **Understand the code you use**  
+> Let AI help you write code, but make sure you understand it.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
