@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Thu, 24 Dec 2026</sub>
+<sub>Fri, 25 Dec 2026</sub>
 
-> ### 學而不思則罔，思而不學則殆。
-> <sub>xué ér bù sī zé wǎng, sī ér bù xué zé dài.</sub>
+> ### 大巧若拙。
+> <sub>dà qiǎo ruò zhuō.</sub>
 >
-> *Learning without thinking leaves you lost; thinking without learning leaves you in peril.*  
-> <sub>— Confucius · 《論語·為政》</sub>
+> *Great skill looks clumsy.*  
+> <sub>— Laozi · 《道德經》第四十五章</sub>
 >
-> **Understand the code you use**  
-> Let AI help you write code, but make sure you understand it.
+> **Simple is hard**  
+> The simplest solution often takes the most skill.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
