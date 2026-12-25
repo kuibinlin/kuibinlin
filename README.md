@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Fri, 25 Dec 2026</sub>
+<sub>Sat, 26 Dec 2026</sub>
 
-> ### 大巧若拙。
-> <sub>dà qiǎo ruò zhuō.</sub>
+> ### 千里之行，始於足下。
+> <sub>qiān lǐ zhī xíng, shǐ yú zú xià.</sub>
 >
-> *Great skill looks clumsy.*  
-> <sub>— Laozi · 《道德經》第四十五章</sub>
+> *A journey of a thousand miles begins beneath your feet.*  
+> <sub>— Laozi · 《道德經》第六十四章</sub>
 >
-> **Simple is hard**  
-> The simplest solution often takes the most skill.
+> **Start small**  
+> Every big system is built from small modules and functions. Start with one.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
