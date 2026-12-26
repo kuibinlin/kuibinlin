@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Sat, 26 Dec 2026</sub>
+<sub>Sun, 27 Dec 2026</sub>
 
-> ### 千里之行，始於足下。
-> <sub>qiān lǐ zhī xíng, shǐ yú zú xià.</sub>
+> ### 君子不器。
+> <sub>jūn zǐ bù qì.</sub>
 >
-> *A journey of a thousand miles begins beneath your feet.*  
-> <sub>— Laozi · 《道德經》第六十四章</sub>
+> *The noble person is not a mere vessel.*  
+> <sub>— Confucius · 《論語·為政》</sub>
 >
-> **Start small**  
-> Every big system is built from small modules and functions. Start with one.
+> **Not a one-tool engineer**  
+> A good engineer isn't defined by one language or framework. They pick up whatever the problem needs.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
