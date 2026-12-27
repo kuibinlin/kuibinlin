@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Sun, 27 Dec 2026</sub>
+<sub>Mon, 28 Dec 2026</sub>
 
-> ### 君子不器。
-> <sub>jūn zǐ bù qì.</sub>
+> ### 吾生也有涯，而知也無涯。
+> <sub>wú shēng yě yǒu yá, ér zhī yě wú yá.</sub>
 >
-> *The noble person is not a mere vessel.*  
-> <sub>— Confucius · 《論語·為政》</sub>
+> *My life has a limit, but knowledge has none.*  
+> <sub>— Zhuangzi · 《莊子·養生主》</sub>
 >
-> **Not a one-tool engineer**  
-> A good engineer isn't defined by one language or framework. They pick up whatever the problem needs.
+> **You can't learn everything**  
+> There will always be another tool. Choose what is worth your time.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
