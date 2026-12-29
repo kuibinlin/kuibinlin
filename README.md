@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Mon, 28 Dec 2026</sub>
+<sub>Tue, 29 Dec 2026</sub>
 
-> ### 吾生也有涯，而知也無涯。
-> <sub>wú shēng yě yǒu yá, ér zhī yě wú yá.</sub>
+> ### 工欲善其事，必先利其器。
+> <sub>gōng yù shàn qí shì, bì xiān lì qí qì.</sub>
 >
-> *My life has a limit, but knowledge has none.*  
-> <sub>— Zhuangzi · 《莊子·養生主》</sub>
+> *A craftsman who wants to do good work must first sharpen his tools.*  
+> <sub>— Confucius · 《論語·衛靈公》</sub>
 >
-> **You can't learn everything**  
-> There will always be another tool. Choose what is worth your time.
+> **Let the robots nag you**  
+> Set up pre-commit hooks and CI on day one, so your teammates don't have to.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
