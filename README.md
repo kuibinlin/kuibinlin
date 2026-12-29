@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Tue, 29 Dec 2026</sub>
+<sub>Wed, 30 Dec 2026</sub>
 
-> ### 工欲善其事，必先利其器。
-> <sub>gōng yù shàn qí shì, bì xiān lì qí qì.</sub>
+> ### 上善若水，水善利萬物而不爭。
+> <sub>shàng shàn ruò shuǐ, shuǐ shàn lì wàn wù ér bù zhēng.</sub>
 >
-> *A craftsman who wants to do good work must first sharpen his tools.*  
-> <sub>— Confucius · 《論語·衛靈公》</sub>
+> *The highest good is like water: it benefits all things and does not compete.*  
+> <sub>— Laozi · 《道德經》第八章</sub>
 >
-> **Let the robots nag you**  
-> Set up pre-commit hooks and CI on day one, so your teammates don't have to.
+> **Help without keeping score**  
+> Help your teammates, even when nobody notices.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
