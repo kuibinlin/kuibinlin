@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Wed, 30 Dec 2026</sub>
+<sub>Thu, 31 Dec 2026</sub>
 
-> ### 上善若水，水善利萬物而不爭。
-> <sub>shàng shàn ruò shuǐ, shuǐ shàn lì wàn wù ér bù zhēng.</sub>
+> ### 讀書百遍，其義自見。
+> <sub>dú shū bǎi biàn, qí yì zì xiàn.</sub>
 >
-> *The highest good is like water: it benefits all things and does not compete.*  
-> <sub>— Laozi · 《道德經》第八章</sub>
+> *Read a book a hundred times, and its meaning will reveal itself.*  
+> <sub>— Dong Yu · 《三國志·魏書》注</sub>
 >
-> **Help without keeping score**  
-> Help your teammates, even when nobody notices.
+> **Read the error message again**  
+> The answer is usually in there. Read it slowly, one more time.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
