@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Thu, 31 Dec 2026</sub>
+<sub>Fri, 01 Jan 2027</sub>
 
-> ### 讀書百遍，其義自見。
-> <sub>dú shū bǎi biàn, qí yì zì xiàn.</sub>
+> ### 兵無常勢，水無常形。
+> <sub>bīng wú cháng shì, shuǐ wú cháng xíng.</sub>
 >
-> *Read a book a hundred times, and its meaning will reveal itself.*  
-> <sub>— Dong Yu · 《三國志·魏書》注</sub>
+> *An army has no fixed formation, as water has no fixed shape.*  
+> <sub>— Sunzi · 《孫子兵法·虛實》</sub>
 >
-> **Read the error message again**  
-> The answer is usually in there. Read it slowly, one more time.
+> **Stay flexible**  
+> Things change. Build so the parts that change are easy to swap.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
