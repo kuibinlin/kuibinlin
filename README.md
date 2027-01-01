@@ -8,16 +8,16 @@ I'm curious about how things work. I like experimenting on my own hardware, from
 Before tech, I taught Chinese, and I still love classical Chinese thought. Here's today's line, with a developer's playful take.
 
 <!-- DAILY:START -->
-<sub>Fri, 01 Jan 2027</sub>
+<sub>Sat, 02 Jan 2027</sub>
 
-> ### 兵無常勢，水無常形。
-> <sub>bīng wú cháng shì, shuǐ wú cháng xíng.</sub>
+> ### 溫故而知新，可以為師矣。
+> <sub>wēn gù ér zhī xīn, kě yǐ wéi shī yǐ.</sub>
 >
-> *An army has no fixed formation, as water has no fixed shape.*  
-> <sub>— Sunzi · 《孫子兵法·虛實》</sub>
+> *Revisit the old to understand the new, and you can be a teacher.*  
+> <sub>— Confucius · 《論語·為政》</sub>
 >
-> **Stay flexible**  
-> Things change. Build so the parts that change are easy to swap.
+> **How LLMs work, 2,500 years early**  
+> Learn from old text, produce something new, and now it's teaching everyone.
 
 <sub>[See all 57 lines →](https://github.com/kuibinlin/kuibinlin/blob/main/WISDOM.md)</sub>
 <!-- DAILY:END -->
